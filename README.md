@@ -54,10 +54,11 @@ If Copilot slash commands such as `/opsx-propose` do not appear right after a re
 
 ## OpenSpec prompt source of truth
 
-- Source of truth: [myproject/.github](myproject/.github)
+- Prompt source: [myproject/.github/prompts](myproject/.github/prompts)
+- Skill source: [myproject/.agents/skills](myproject/.agents/skills)
 - Synced target for root workspace chat discovery: [.github](.github)
 
-The sync script `scripts/sync-opsx-prompts.sh` updates OpenSpec prompts/skills under `myproject/.github` and then copies them to the root `.github` folder.
+The sync script `scripts/sync-opsx-prompts.sh` updates OpenSpec assets and copies prompts to `.github/prompts` and skills to `.github/skills`, preserving unrelated files in those directories.
 
 ## Repository notes
 
