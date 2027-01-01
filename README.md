@@ -17,7 +17,7 @@ There is no application runtime in this repository right now; `package.json` exi
 
 This repository configures GitHub Codespaces with the following development tools:
 
-- ASP.NET Core 8 runtime
+- .NET 10 SDK (10.0.400 feature band) and .NET 8 SDK, including their ASP.NET Core runtimes
 - Node.js 22
 - OpenSpec installed globally in the dev container
 - SQLite 3
@@ -26,6 +26,7 @@ After opening the repository in GitHub Codespaces, rebuild the dev container so 
 
 ### Verify installed tools
 
+- `dotnet --list-sdks`
 - `dotnet --list-runtimes`
 - `node --version`
 - `openspec --version`
